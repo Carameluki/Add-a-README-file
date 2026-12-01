@@ -149,7 +149,7 @@ function crearFormulario() {
   form.addMultipleChoiceItem()
     .setTitle(T.motivo)
     .setHelpText('Según el diagnóstico principal de ingreso.')
-    .setChoiceValues(['Respiratorio', 'Séptico', 'Neurológico', 'Postoperatorio', 'Otros'])
+    .setChoiceValues(['Respiratorio', 'Cardiovascular', 'Séptico', 'Neurológico', 'Postoperatorio', 'Otros'])
     .setRequired(true);
   form.addTextItem().setTitle(T.motivoOtro);
   numero(form, T.apache, 0, 71, 'Severidad del ingreso. Dejar en blanco si no está registrado.', false);
