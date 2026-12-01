@@ -4,7 +4,7 @@ const path = require('path');
 const {
   Document, Packer, Paragraph, TextRun, ImageRun, Table, TableRow, TableCell,
   AlignmentType, HeadingLevel, LevelFormat, WidthType, BorderStyle, ShadingType,
-  PageBreak, Footer, PageNumber, TableOfContents, VerticalAlign,
+  PageBreak, Footer, PageNumber, TableOfContents, VerticalAlign, TabStopType,
 } = require('docx');
 
 const DIR = __dirname;
@@ -189,7 +189,16 @@ const portada = [
     spacing: { after: 240 },
     children: [new TextRun({ text: 'Tabla de contenidos', bold: true })],
   }),
-  new TableOfContents('Tabla de contenidos', { hyperlink: true, headingStyleRange: '1-4' }),
+  // Índice como texto fijo si existe toc.json (Google Docs no llena el campo automático de Word)
+  ...(fs.existsSync(path.join(DIR, 'toc.json'))
+    ? JSON.parse(fs.readFileSync(path.join(DIR, 'toc.json'), 'utf8')).map(e => new Paragraph({
+        tabStops: [{ type: TabStopType.RIGHT, position: TEXT_WIDTH, leader: 'dot' }],
+        indent: { left: (e.level - 1) * 360 },
+        spacing: { line: 360, after: 0 },
+        children: [new TextRun({ text: e.text, bold: e.level === 1 || undefined }),
+                   new TextRun({ text: `\t${e.page}`, bold: e.level === 1 || undefined })],
+      }))
+    : [new TableOfContents('Tabla de contenidos', { hyperlink: true, headingStyleRange: '1-4' })]),
   new Paragraph({ children: [new PageBreak()] }),
 ];
 
