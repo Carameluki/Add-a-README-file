@@ -166,6 +166,8 @@ Dado que se tratará de un estudio observacional y retrospectivo basado en la re
 
 La información será manejada de manera anónima y confidencial, asignando códigos a cada registro y evitando el uso de nombres, números de historia u otros datos identificables. El acceso a la base de datos estará restringido únicamente al equipo de investigación y los resultados serán reportados de manera agrupada, sin posibilidad de identificar a los participantes.
 
+Para la verificación del estado vital en el SINADEF, el número de documento de identidad de los pacientes se utilizará únicamente para esa consulta, que realizará el asesor del estudio con su acceso autorizado. Ese dato no se incorporará a la base de datos ni a la ficha de recolección, y de la consulta solo se registrará la condición de fallecido y la fecha de defunción.
+
 # VII. Cronograma y financiamiento
 
 | Actividad | Nov 2026 | Dic 2026 | Ene 2027 | Feb 2027 | Mar 2027 | Abr 2027 |
