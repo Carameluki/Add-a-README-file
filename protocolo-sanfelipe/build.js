@@ -174,7 +174,7 @@ const portada = [
   center('UNIVERSIDAD PERUANA DE CIENCIAS APLICADAS', true, 120),
   center('FACULTAD DE CIENCIAS DE LA SALUD', true, 120),
   center('PROGRAMA ACADÉMICO DE MEDICINA', true, 240),
-  center('Asociación entre el alto riesgo de Apnea Obstructiva de Sueño según el cuestionario STOP-BANG y desenlaces adversos en pacientes adultos críticos en la Unidad de Cuidados Intensivos en la clínica San Felipe, Lima', false, 240),
+  center('Prevalencia del alto riesgo de apnea obstructiva del sueño según el cuestionario STOP-BANG y su asociación con desenlaces adversos en pacientes adultos críticos de la Unidad de Cuidados Intensivos de la Clínica San Felipe, Lima', false, 240),
   center('TESIS', true, 0),
   center('Para optar el título profesional de Médico Cirujano', false, 240),
   center('AUTOR(ES)', true),
