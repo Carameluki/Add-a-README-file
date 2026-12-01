@@ -48,7 +48,7 @@ El objetivo general es descriptivo, por lo que no requiere una hipótesis de con
 
 ## A. Diseño
 
-El estudio será de tipo observacional, descriptivo y analítico, de cohorte retrospectiva. Se considerará una cohorte de pacientes adultos hospitalizados en la UCI de la Clínica San Felipe, durante el periodo comprendido entre 2023 y 2025. El componente descriptivo estimará la prevalencia de alto riesgo de AOS, y el componente analítico explorará su asociación con los desenlaces. Los participantes serán clasificados en dos grupos de exposición según el puntaje del cuestionario STOP-BANG aplicado al ingreso o en las primeras 24-48 horas de hospitalización y se considerará como expuestos a aquellos pacientes con un puntaje ≥3, lo que corresponde a un alto riesgo de AOS, mientras que se definirá como no expuestos a los pacientes con puntaje <3, correspondiendo a un bajo riesgo. El seguimiento se realizará durante la estancia en UCI, registrándose los siguientes desenlaces: mortalidad a los 28 días, ventilación mecánica prolongada (≥ 7 días) y estancia prolongada en UCI (≥ 14 días). La procedencia y recolección de datos se realizará mediante historias clínicas del establecimiento de salud elegido, aplicando criterios de inclusión y exclusión.
+El estudio será de tipo observacional, descriptivo y analítico, de cohorte retrospectiva. Se considerará una cohorte de pacientes adultos hospitalizados en la UCI de la Clínica San Felipe, durante el periodo comprendido entre 2023 y 2025. El componente descriptivo estimará la prevalencia de alto riesgo de AOS, y el componente analítico explorará su asociación con los desenlaces. Los participantes serán clasificados en dos grupos de exposición según el puntaje del cuestionario STOP-BANG aplicado al ingreso o en las primeras 24-48 horas de hospitalización y se considerará como expuestos a aquellos pacientes con un puntaje ≥3, lo que corresponde a un alto riesgo de AOS, mientras que se definirá como no expuestos a los pacientes con puntaje <3, correspondiendo a un bajo riesgo. El seguimiento se realizará desde el ingreso a la UCI, registrándose los siguientes desenlaces: ventilación mecánica prolongada (≥ 7 días), estancia prolongada en UCI (≥ 14 días) y eventos cardiocerebrovasculares durante la estancia en UCI, y mortalidad a los 28 días del ingreso a la UCI. La procedencia y recolección de datos se realizará mediante historias clínicas del establecimiento de salud elegido, aplicando criterios de inclusión y exclusión.
 
 ## B. Población, muestra y muestreo
 
@@ -65,7 +65,7 @@ Se considera a los sujetos que cumplan los siguientes criterios:
 - Edad ≥ 18 años al ingreso a la UCI.
 - Ingresó a la UCI durante el período 2023-2025.
 - Disponibilidad de la historia clínica completa.
-- Registro del puntaje STOP-BANG aplicado al ingreso o en las primeras 24 a 48 horas de hospitalización.
+- Registro del cuestionario STOP-BANG aplicado al ingreso o en las primeras 24 a 48 horas de hospitalización, completo o con datos suficientes para clasificar el riesgo (sección VI.E).
 
 #### c) Criterios de exclusión
 
@@ -87,18 +87,19 @@ El cálculo del tamaño de muestra se realizó para el objetivo general, mediant
 
 ![Imagen 1. Fórmula para la estimación de una proporción](formula.png|260)
 
-Donde Z⍺/2 = 1.96 corresponde a un nivel de confianza del 95%, d = 0.07 es la precisión absoluta y p es la proporción esperada de pacientes con alto riesgo de AOS. Cho et al. (2020) reportaron que el 67.2% de los pacientes hospitalizados presentan un puntaje STOP-BANG ≥3 (16), por lo que se usó p = 0.672. Se eligió una precisión absoluta de ±7% porque, para una proporción esperada alta (67.2%), equivale a un error relativo cercano al 10%, adecuado para un estudio descriptivo de prevalencia en un solo centro. El tamaño de muestra resultante fue de 173 pacientes, que se redondeó a 175 ingresos a la UCI como tamaño mínimo. Si el tiempo lo permite, se continuará la revisión en el mismo orden aleatorio, lo que aumentará la precisión de la estimación y la potencia de los análisis de asociación. Si se conoce el número total de ingresos elegibles del periodo, se aplicará la corrección por población finita, que podría reducir este número.
+Donde Zα/2 = 1.96 corresponde a un nivel de confianza del 95%, d = 0.07 es la precisión absoluta y p es la proporción esperada de pacientes con alto riesgo de AOS. Cho et al. (2020) reportaron que el 67.2% de los pacientes hospitalizados presentan un puntaje STOP-BANG ≥3 (16), por lo que se usó p = 0.672. Se eligió una precisión absoluta de ±7% porque, para una proporción esperada alta (67.2%), equivale a un error relativo cercano al 10%, adecuado para un estudio descriptivo de prevalencia en un solo centro. El tamaño de muestra resultante fue de 173 pacientes, que se redondeó a 175 ingresos a la UCI como tamaño mínimo. Si el tiempo lo permite, se continuará la revisión en el mismo orden aleatorio, lo que aumentará la precisión de la estimación y la potencia de los análisis de asociación.
 
-Para los objetivos específicos de asociación, la proporción esperada de 67.2% implica una razón aproximada de 2:1 entre pacientes expuestos (STOP-BANG ≥3) y no expuestos (STOP-BANG <3), es decir, alrededor de 117 y 58 pacientes. A partir del estudio prospectivo de Valdivia et al. (2021), que reportó una mortalidad de 14.4% en el grupo de bajo riesgo (17), y aplicando la fórmula de Kelsey para comparación de dos proporciones con grupos no balanceados (r = 2), con un nivel de confianza del 95% (Z⍺/2 = 1.96) y una potencia del 80% (Zβ = 0.84), esta muestra permitirá detectar una mortalidad de 33.8% o más en el grupo de alto riesgo. Diferencias menores podrían no detectarse, por lo que los análisis de asociación se considerarán exploratorios.
+Para los objetivos específicos de asociación, la proporción esperada de 67.2% implica una razón aproximada de 2:1 entre pacientes expuestos (STOP-BANG ≥3) y no expuestos (STOP-BANG <3), es decir, alrededor de 117 y 58 pacientes. A partir del estudio prospectivo de Valdivia et al. (2021), que reportó una mortalidad de 14.4% en el grupo de bajo riesgo (17), y aplicando la fórmula de Kelsey para comparación de dos proporciones con grupos no balanceados (r = 2), con un nivel de confianza del 95% (Zα/2 = 1.96) y una potencia del 80% (Zβ = 0.84), esta muestra permitirá detectar una mortalidad de 33.8% o más en el grupo de alto riesgo. Diferencias menores podrían no detectarse, por lo que los análisis de asociación se considerarán exploratorios.
 
 ## C. Variables y operacionalización
 
 | Variable | Definición conceptual | Definición operacional | Tipo / Escala | Categorías / Rangos | Unidad |
 | --- | --- | --- | --- | --- | --- |
 | **STOP-Bang (riesgo)** | Clasificación del riesgo de AOS según puntaje | Bajo 0–2, Alto ≥3 | Variable principal (objetivo general); independiente en los análisis de asociación, categórica ordinal | Bajo / Alto | — |
-| **Mortalidad hospitalaria a los 28 días** | Defunción a los 28 días de la hospitalización actual | Estado vital a los 28 días de ingreso a UCI | Dependiente, dicotómica | Vivo / Fallecido | — |
+| **Mortalidad a los 28 días** | Defunción dentro de los 28 días posteriores al ingreso a UCI | Estado vital a los 28 días del ingreso a UCI, según la historia clínica o el SINADEF (sección VI.E) | Dependiente, dicotómica | Vivo / Fallecido | — |
 | **Ventilación mecánica prolongada** | Curso de VM de duración larga asociado a mayor complejidad y peor pronóstico | Tiempo desde intubación inicial hasta extubación definitiva ≥ 7 días (18) | Dependiente, dicotómica | Sí / No | Días (para análisis continuo adicional) |
 | **Estancia en UCI prolongada** | Permanencia en UCI mayor a lo esperado para cuadros similares | ≥14 días de UCI (19) | Dependiente, dicotómica | Sí / No | Días |
+| **Eventos cardiocerebrovasculares adversos** | Complicaciones cardiovasculares o cerebrovasculares agudas durante la estancia en UCI | Registro en la historia clínica de hipertensión resistente, arritmias, infarto agudo de miocardio, insuficiencia cardíaca o ACV durante la estancia en UCI | Dependiente, dicotómica | Sí / No | — |
 | **Edad** | Tiempo de vida del paciente | Años cumplidos al ingreso a UCI | Confusora, continua | — | Años |
 | **Sexo** | Característica biológica | Registrado en historia clínica | Confusora, dicotómica | Masculino / Femenino | — |
 | **IMC** | Relación peso-talla asociada a adiposidad | Peso(kg)/Talla(m)^2 en primeras 24 h | Confusora, continua | También por categorías OMS (normal/sobrepeso/obesidad I–III) | kg/m² |
@@ -106,6 +107,7 @@ Para los objetivos específicos de asociación, la proporción esperada de 67.2%
 | **Hipertensión arterial** | Comorbilidad cardiovascular frecuente en AOS | Diagnóstico previo/documentado o tratamiento antihipertensivo | Confusora, dicotómica | Sí / No | — |
 | **Motivo de ingreso a UCI** | Etiología del cuadro crítico | Categorías clínicas según diagnóstico principal | Confusora, categórica | Respiratorio / Séptico / Neurológico / Post-op / Otros | — |
 | **Oxigenación inicial** | Grado de insuficiencia respiratoria al momento del ingreso a UCI | Medición de la saturación de oxígeno (SatO2) y/o la relación PaO2/FiO2, y las condiciones de PaO2 con FiO2 21% al ingreso | Confusora, continua | Saturación de O2 <90%; PaO2 <80 mmHg; PaO2/FiO2 <380 | — |
+| **Severidad del ingreso** | Gravedad del cuadro crítico al ingreso a UCI | Puntajes APACHE II y SOFA consignados en la historia clínica al ingreso | Confusora, continua | APACHE II: 0–71; SOFA: 0–24 | Puntos |
 | **Comorbilidades al ingreso** | Presencia de condiciones clínicas preexistentes al momento del ingreso al hospital o UCI que pueden influir en el pronóstico del paciente | Evaluación de comorbilidades preexistentes como hipertensión, insuficiencia cardíaca, ACV previo, enfermedad coronaria, diabetes mellitus, TIA | Confusora, dicotómica | Sí / No | — |
 
 ![Imagen 2. Diagrama DAG](dag.png|590)
@@ -114,7 +116,7 @@ Para los objetivos específicos de asociación, la proporción esperada de 67.2%
 
 La recolección de datos se realizará mediante una ficha estructurada diseñada con base en la tabla de operacionalización de variables. Esta ficha nos permitirá registrar de manera ordenada la información proveniente de las historias clínicas electrónicas y de los registros institucionales de la UCI de la Clínica San Felipe.
 
-La ficha incluirá variables demográficas (edad, sexo), clínicas (IMC, circunferencia de cuello, comorbilidades, motivo de ingreso, oxigenación inicial), de exposición (puntaje total y categoría de riesgo del cuestionario STOP-BANG) y de desenlace (ventilación mecánica prolongada, estancia prolongada en UCI y mortalidad a los 28 días).
+La ficha incluirá variables demográficas (edad, sexo), clínicas (IMC, circunferencia de cuello, comorbilidades, motivo de ingreso, severidad del ingreso según APACHE II y SOFA, oxigenación inicial), de exposición (ítems, puntaje total y categoría de riesgo del cuestionario STOP-BANG) y de desenlace (ventilación mecánica prolongada, estancia prolongada en UCI, eventos cardiocerebrovasculares y mortalidad a los 28 días).
 
 El cuestionario STOP-BANG será el instrumento principal para evaluar el riesgo de AOS. Este consta de ocho ítems dicotómicos, con una puntuación total de 0 a 8 puntos. Un puntaje ≥3 será considerado como alto riesgo de AOS, y <3 como bajo riesgo.
 
@@ -154,7 +156,7 @@ El análisis descriptivo incluirá las características basales de la población
 
 El análisis bivariado se utilizará para explorar la asociación entre el alto riesgo de AOS (puntaje STOP-Bang ≥3) y los desenlaces adversos. Se emplearán las pruebas estadísticas chi-cuadrado o Fisher para variables categóricas y t de Student o U de Mann-Whitney para variables numéricas, según corresponda.
 
-Para el análisis multivariado, se aplicará regresión de Poisson con varianza robusta a fin de estimar la asociación entre el alto riesgo de AOS (variable independiente) y la mortalidad a los 28 días (variable dependiente), ajustando por posibles variables confusoras: edad, sexo, IMC, comorbilidades, motivo y severidad de ingreso. El número de covariables se limitará según el número de eventos observados. No se incluirán las variables "ventilación mecánica prolongada" ni "estancia prolongada en UCI" en este modelo, dado que se consideran variables intermedias en la ruta causal entre STOP-Bang y mortalidad. Se usarán modelos análogos para la ventilación mecánica prolongada, la estancia prolongada y los eventos cardiocerebrovasculares.
+Para el análisis multivariado, se aplicará regresión de Poisson con varianza robusta a fin de estimar la asociación entre el alto riesgo de AOS (variable independiente) y la mortalidad a los 28 días (variable dependiente), ajustando por posibles variables confusoras: edad, sexo, IMC, comorbilidades, motivo y severidad de ingreso. El número de covariables se limitará según el número de eventos observados y, dado que la edad, el sexo y el IMC forman parte del puntaje STOP-BANG, se evaluará previamente la colinealidad mediante el factor de inflación de la varianza. No se incluirán las variables "ventilación mecánica prolongada" ni "estancia prolongada en UCI" en este modelo, dado que se consideran variables intermedias en la ruta causal entre STOP-Bang y mortalidad. Se usarán modelos análogos para la ventilación mecánica prolongada, la estancia prolongada y los eventos cardiocerebrovasculares.
 
 Adicionalmente, se explorará el posible efecto mediador de dichas variables mediante análisis de modelos separados, comparando el efecto del STOP-Bang sobre la mortalidad con y sin ajuste por ventilación y estancia, a fin de identificar el efecto directo y el efecto total de la exposición sobre el desenlace. Como análisis de sensibilidad, los modelos se repetirán incluyendo solo el primer ingreso de cada paciente. Los resultados se expresarán como riesgo relativo (RR), con sus respectivos intervalos de confianza del 95% (IC 95%).
 
@@ -172,7 +174,7 @@ Para la verificación del estado vital en el SINADEF, el número de documento de
 
 | Actividad | Nov 2026 | Dic 2026 | Ene 2027 | Feb 2027 | Mar 2027 | Abr 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Aprobación de la enmienda del protocolo | X | X | | | | |
+| Aprobación de la versión modificada del protocolo | X | X | | | | |
 | Recolección de datos (historias clínicas UCI) | X | X | X | | | |
 | Depuración y entrega de la base de datos | | | X | | | |
 | Doble digitación de la muestra aleatoria y concordancia | | | X | X | | |
