@@ -3,7 +3,7 @@
 Todo el curso de Medicina Legal (Ciclo 9, UPC) **indexado, con OCR y listo para que Claude lo use**.
 Pegas una pregunta de examen y en menos de 30 segundos te dice si está en el banco, cuál es la correcta, en qué semana y página del PPT del profe está, qué dice textual, y el razonamiento de por qué.
 
-**28 fuentes · 915 páginas · 54 preguntas de banco con la correcta ya detectada · 746 páginas con OCR · 67 páginas-foto descritas con visión → 0 páginas ciegas.**
+**30 fuentes · 1036 páginas · 54 preguntas de banco con la correcta ya detectada · 805 páginas con OCR · 86 páginas leídas con visión → 0 páginas ciegas.** (Se agregaron Psiquiatría Forense Sem14 y el PPT de Pediatría Forense Sem12.)
 
 ---
 
@@ -94,14 +94,14 @@ Otros comandos:
 | `python responder.py "pregunta"` | Busca + renderiza las páginas clave. El comando del día a día. |
 | `python buscar.py "pregunta"` | Solo la búsqueda, sin imágenes. Pega la pregunta **con sus alternativas**: el banco la encuentra igual. |
 | `python render.py <key> <pág>` | Renderiza una página suelta a PNG. Ej: `python render.py vip 12` |
-| `python fuentes.py` | Lista las 28 fuentes con su `key`. |
+| `python fuentes.py` | Lista las 30 fuentes con su `key`. |
 
 ---
 
 ## 📁 Qué hay adentro
 
 ```
-pdfs/                    los 28 PDFs: 26 del curso por semana + banco VIP PACK + PC1
+pdfs/                    los 30 PDFs: 28 del curso por semana + banco VIP PACK + PC1
 indice.json              el cerebro: 915 páginas indexadas (texto + OCR) + banco parseado
 ocr_cache.json           el OCR cacheado, para no repetirlo
 vision_cache.json        descripciones por visión de las páginas-foto sin texto

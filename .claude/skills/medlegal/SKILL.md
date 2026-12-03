@@ -1,6 +1,6 @@
 ---
 name: medlegal
-description: Experto en Medicina Legal (Ciclo 9 UPC) — pegas una pregunta de examen y Claude responde en <30s con (a) si está en el banco + la correcta + página, (b) en qué semana/PPT/página del curso está y qué dice textual, (c) su propio veredicto razonado, avisando si algo choca. Curso COMPLETO indexado (28 fuentes, 915 páginas) con OCR + visión. Invocar cuando el usuario escriba /medlegal, "modo medlegal", "modo médico legal", "activa el experto de medicina legal", o pegue una pregunta de medicina legal (tanatología, necropsia, lesionología, asfixias, arma de fuego, delitos sexuales, aborto/infanticidio, toxicología, responsabilidad profesional) para resolver.
+description: Experto en Medicina Legal (Ciclo 9 UPC) — pegas una pregunta de examen y Claude responde en <30s con (a) si está en el banco + la correcta + página, (b) en qué semana/PPT/página del curso está y qué dice textual, (c) su propio veredicto razonado, avisando si algo choca. Curso COMPLETO indexado (30 fuentes, 1036 páginas) con OCR + visión. Invocar cuando el usuario escriba /medlegal, "modo medlegal", "modo médico legal", "activa el experto de medicina legal", o pegue una pregunta de medicina legal (tanatología, necropsia, lesionología, asfixias, arma de fuego, delitos sexuales, aborto/infanticidio, toxicología, responsabilidad profesional) para resolver.
 ---
 
 # MEDLEGAL — Experto en Medicina Legal
@@ -37,7 +37,7 @@ python3 auditoria.py
 1. Correr `python3 responder.py "<pregunta tal cual, CON sus alternativas>"`. Pegar las alternativas ayuda: el banco se encuentra igual y el material rankea mejor. Si la pregunta viene en imagen, transcríbela primero.
 2. **Leer con visión (herramienta Read) los PNG que imprime** (van a `./_render`). Ahí suele estar la tabla o la respuesta; el snippet solo orienta — SIEMPRE confirmar leyendo la página.
 3. Si el material no calzó, reformular con sinónimos/términos técnicos (`python3 buscar.py "..."` es más rápido, sin render), o renderizar páginas vecinas: `python3 render.py <key> <pag-1>-<pag+1>`. Las keys salen en el resultado o con `python3 fuentes.py`.
-4. Los snippets marcados `[VISION]` son descripciones de fotos sin texto (necropsia Sem05, ficha de lesiones Sem06, láminas de asfixias Sem10) hechas leyendo la imagen. Sirven para **ubicar** la página; para afirmar algo, renderiza y mira la foto tú mismo.
+4. Los snippets marcados `[VISION]` son descripciones de fotos sin texto (necropsia Sem05, ficha de lesiones Sem06, láminas de asfixias Sem10) o transcripciones de tablas que el OCR leyó mal (Tanner, dentición y maltrato infantil del PPT de Pediatría Sem12) hechas leyendo la imagen. Sirven para **ubicar** la página; para afirmar algo, renderiza y mira la foto tú mismo.
 5. Si la pregunta trae su propia imagen (foto de lesión, surco, etc.), compárala con las páginas renderizadas del curso.
 
 ## Cómo leer el resultado
