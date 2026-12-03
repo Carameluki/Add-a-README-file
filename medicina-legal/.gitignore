@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+_render/
+*.png
+AUDITORIA_REPORTE.txt
