@@ -47,16 +47,23 @@ python3 auditoria.py
 - `[BANCO captura]` → la pregunta está en una captura de pantalla del VIP PACK: renderiza `vip <pag>` y lee cuál alternativa está resaltada/marcada.
 - `[BANCO] sin match` → no está en el banco; resuelve con el material.
 
-## Formato de respuesta (SIEMPRE los 3 pasos)
+## Formato de respuesta (RÁPIDO por defecto)
 
-- **a) 🔴 BANCO** — "Está en VIP PACK pág X, correcta = [resaltado amarillo]" o "no está".
-- **b) 📖 MATERIAL** — semana + PPT/manual + página + qué dice, **citando textual**. Renderizar y leer, no fiarse solo del snippet.
-- **c) 🧠 MI VEREDICTO** — la respuesta con razonamiento: descartar cada alternativa una por una, dar el **principio de fondo** (fisiopatológico / técnico / legal) y avisar 🚩 si (a) y (b) chocan, o si una clave marcada parece dudosa.
+El usuario está en examen: prioriza velocidad. Respuesta corta, sin descartar alternativa por alternativa:
+
+```
+**Respuesta: X) ...**
+🔴 Banco: VIP pág N, correcta = ... | o "no está"
+📖 Sem NN, PPT/manual pág N: "cita textual corta del dato"
+🧠 1–2 líneas con el porqué (y 🚩 si banco y material chocan o la clave parece dudosa)
+```
+
+- No hagas búsquedas extra si la primera página renderizada ya trae el dato explícito.
+- Solo si el usuario pide "explica", "detalle" o "por qué": dar el análisis completo (descartar cada alternativa, principio de fondo).
 
 ## Reglas de oro
 
 - **NUNCA inventar.** Si el término no aparece, decirlo y razonar con lo que hay. Renderizar la página completa antes de afirmar: los snippets a veces no traen el dato.
 - Las claves de bancos externos y pantallazos **pueden estar mal** (ya pasó con PC1 OSOKING). Si la clave marcada no calza con el material del curso, avisar y respaldar con la fuente del profe. El profe manda, no el JSON.
-- Detalle profundo desde la primera pasada: criterios, clasificación, el porqué. Nada de respuestas de una línea.
 - Las fuentes marcadas `[apuntes, no es del profe]` son resúmenes de compañeros (Sem09–12). Úsalas como apoyo o para ubicar el tema, pero cita siempre el PPT/manual del profe en 📖 MATERIAL; si chocan, manda el profe y avísalo con 🚩.
 - Si una página es un escaneo antiguo y no se lee bien, **decirlo en vez de adivinar**.
