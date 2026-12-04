@@ -141,18 +141,25 @@ def buscar(q, topn=4):
     mm.sort(key=lambda x: (-x[0], -x[1]))
     mat, vistos = [], set()
     # Las paginas del banco contienen TODAS las palabras de su pregunta y
-    # tapan al material del profe. Cupo: si ya hubo match estructurado, ninguna
-    # (la respuesta del banco ya esta arriba); si no, maximo 2 (capturas).
-    cupo_banco = 0 if banco else 2
+    # tapan al material del profe; y al reves, como son largas, a veces quedan
+    # debajo. Por eso van en cupos separados: hasta `topn` paginas del curso y
+    # hasta 2 del banco (ninguna si ya hubo match EXACTO estructurado).
+    cupo_curso = topn
+    cupo_banco = 0 if (banco and banco["exacta"]) else 2
     for s, hit, p in mm:
-        if p["tipo"] == "banco":
-            if cupo_banco <= 0:
-                continue
-            cupo_banco -= 1
+        if cupo_curso <= 0 and cupo_banco <= 0:
+            break
+        es_banco = p["tipo"] == "banco"
+        if (es_banco and cupo_banco <= 0) or (not es_banco and cupo_curso <= 0):
+            continue
         firma = p["norm"][:400]
         if firma and firma in vistos:      # paginas duplicadas (VIP PACK repite)
             continue
         vistos.add(firma)
+        if es_banco:
+            cupo_banco -= 1
+        else:
+            cupo_curso -= 1
         if p.get("vision"):
             base = "[VISION] " + p["vision"]
         else:
@@ -163,12 +170,10 @@ def buscar(q, topn=4):
                     "es_captura": p["es_captura"], "solo_imagen": p["solo_imagen"],
                     "necesita_render": p["solo_imagen"] or p["es_captura"],
                     "snippet": base[:260].replace("\n", " ")})
-        if len(mat) >= topn:
-            break
 
-    # captura de banco como fuente de respuesta si no hubo estructurado
+    # captura de banco como fuente de respuesta si no hubo match exacto
     banco_captura = None
-    if not banco:
+    if not (banco and banco["exacta"]):
         for m in mat:
             if m["es_captura"] and m["cobertura"] >= 0.5:
                 banco_captura = {"pagina": m["pagina"], "cobertura": m["cobertura"]}
@@ -184,10 +189,10 @@ def resumen(r):
         L.append(f"  Enunciado: {b['enunciado']}")
         L.append(f"  >> CORRECTA: {b['correcta']}")
         L.append(f"  Alts: {' | '.join(b['alternativas'])}")
-    elif r["banco_captura"]:
+    if r["banco_captura"]:
         c = r["banco_captura"]
         L.append(f"[BANCO captura] VIP PACK pag {c['pagina']} (cob {c['cobertura']}) -> render 'vip {c['pagina']}' para leer resaltado")
-    else:
+    if not r["banco"] and not r["banco_captura"]:
         L.append("[BANCO] sin match")
     L.append("[MATERIAL DEL CURSO] top:")
     for m in r["material"]:
