@@ -7,7 +7,7 @@ Material de estudio con el **copiloto de Medicina Legal** (skill `medlegal` para
 | Ruta | Qué es |
 |---|---|
 | `.claude/skills/medlegal/` | La skill. Se activa sola al abrir este repo con Claude Code (web, app o terminal). |
-| `medicina-legal/` | El "cerebro": 30 PDFs del curso (Ciclo 9 UPC), índice con OCR + visión, buscador y auditoría. Ver su [README](medicina-legal/README.md). |
+| `medicina-legal/` | El "cerebro": 30 PDFs del curso (Ciclo 9 UPC) + 3 de apuntes de compañeros (Sem09–12), índice con OCR + visión, buscador y auditoría. Ver su [README](medicina-legal/README.md). |
 | `edades-laxantes.png` | Tabla de laxantes por edad (guía de estreñimiento pediátrico). |
 | `herniaciones.png` | Diagrama de herniaciones cerebrales (guía de alteración de conciencia). |
 
@@ -38,7 +38,7 @@ python responder.py "tu pregunta con sus alternativas"
 
 ## Estado (auditoría)
 
-`EL CEREBRO ESTA SANO` · 30 fuentes · 1036 páginas · 54 preguntas de banco (las 54 se encuentran aunque las pegues con alternativas) · 0 páginas ciegas (86 páginas de fotos o tablas leídas con visión).
+`EL CEREBRO ESTA SANO` · 33 fuentes · 1059 páginas · 54 preguntas de banco (las 54 se encuentran aunque las pegues con alternativas) · 0 páginas ciegas (86 páginas de fotos o tablas leídas con visión).
 
 ---
 

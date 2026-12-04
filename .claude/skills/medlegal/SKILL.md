@@ -1,6 +1,6 @@
 ---
 name: medlegal
-description: Experto en Medicina Legal (Ciclo 9 UPC) — pegas una pregunta de examen y Claude responde en <30s con (a) si está en el banco + la correcta + página, (b) en qué semana/PPT/página del curso está y qué dice textual, (c) su propio veredicto razonado, avisando si algo choca. Curso COMPLETO indexado (30 fuentes, 1036 páginas) con OCR + visión. Invocar cuando el usuario escriba /medlegal, "modo medlegal", "modo médico legal", "activa el experto de medicina legal", o pegue una pregunta de medicina legal (tanatología, necropsia, lesionología, asfixias, arma de fuego, delitos sexuales, aborto/infanticidio, toxicología, responsabilidad profesional) para resolver.
+description: Experto en Medicina Legal (Ciclo 9 UPC) — pegas una pregunta de examen y Claude responde en <30s con (a) si está en el banco + la correcta + página, (b) en qué semana/PPT/página del curso está y qué dice textual, (c) su propio veredicto razonado, avisando si algo choca. Curso COMPLETO indexado (33 fuentes, 1059 páginas) con OCR + visión. Invocar cuando el usuario escriba /medlegal, "modo medlegal", "modo médico legal", "activa el experto de medicina legal", o pegue una pregunta de medicina legal (tanatología, necropsia, lesionología, asfixias, arma de fuego, delitos sexuales, aborto/infanticidio, toxicología, responsabilidad profesional) para resolver.
 ---
 
 # MEDLEGAL — Experto en Medicina Legal
@@ -58,4 +58,5 @@ python3 auditoria.py
 - **NUNCA inventar.** Si el término no aparece, decirlo y razonar con lo que hay. Renderizar la página completa antes de afirmar: los snippets a veces no traen el dato.
 - Las claves de bancos externos y pantallazos **pueden estar mal** (ya pasó con PC1 OSOKING). Si la clave marcada no calza con el material del curso, avisar y respaldar con la fuente del profe. El profe manda, no el JSON.
 - Detalle profundo desde la primera pasada: criterios, clasificación, el porqué. Nada de respuestas de una línea.
+- Las fuentes marcadas `[apuntes, no es del profe]` son resúmenes de compañeros (Sem09–12). Úsalas como apoyo o para ubicar el tema, pero cita siempre el PPT/manual del profe en 📖 MATERIAL; si chocan, manda el profe y avísalo con 🚩.
 - Si una página es un escaneo antiguo y no se lee bien, **decirlo en vez de adivinar**.

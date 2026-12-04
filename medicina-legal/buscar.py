@@ -132,6 +132,8 @@ def buscar(q, topn=4):
             s, hit = _bm25(qset, qbig, _DOCS[i])
             if p.get("vision"):
                 s *= 0.75      # descripcion por vision: que el texto del profe pese mas
+            if p["tipo"] == "apuntes":
+                s *= 0.85      # apuntes de companeros: que el material del profe vaya primero
             if _TOC[i]:
                 s *= 0.4       # indice del manual: solo orienta
             if hit:

@@ -11,6 +11,11 @@ def sources():
         name=os.path.basename(f)
         if name in ("MED LEGAL VIP PACK.pdf","PC1 OSOKING.pdf"): continue
         stem=os.path.splitext(name)[0]
+        if stem.startswith("Apuntes"):
+            # resumenes hechos por companeros: utiles, pero NO son material del profe
+            label="Apuntes de companeros - "+stem.replace("Apuntes__","").replace("_"," ")+" [apuntes, no es del profe]"
+            out.append({"key":slug(stem),"path":f,"label":label,"tipo":"apuntes","semana":0,"recurso":False})
+            continue
         m=re.match(r"Semana(\d+)",stem); sem=int(m.group(1)) if m else 0
         rec="Recursos" in stem
         label=re.sub(r"^Semana\d+_?","",stem).replace("__"," ").replace("_"," ").strip()
