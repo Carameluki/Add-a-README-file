@@ -59,6 +59,7 @@ El usuario está en examen: prioriza velocidad. Respuesta corta, sin descartar a
 📋 Caso: no hace falta | o "⚠️ FALTA EL CASO: pégalo, la respuesta depende de ..."
 ```
 
+- **Preguntas de foto ("determine/describa las lesiones de la figura"):** responder en UNA línea, como lo pide el profe: `Respuesta: <lesión principal> con <lesión asociada> (<clasificación>), y <lesiones menores> en <zona>.` Ej.: "Herida contusa con equimosis perilesional (contusión simple), y excoriaciones leves en la zona del mentón." Sin data, sin diferencial ni descripción larga, salvo que lo pidan.
 - La línea 📋 va SIEMPRE. Si la pregunta dice "este caso", "el paciente", "esta lesión" y las alternativas no se distinguen sin los datos del caso (edad, distancia, tiempo, hallazgos), marca ⚠️ FALTA EL CASO, di qué dato falta y da la respuesta más probable como provisional.
 
 - No hagas búsquedas extra si la primera página renderizada ya trae el dato explícito.
