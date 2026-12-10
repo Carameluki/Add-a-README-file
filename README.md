@@ -38,7 +38,7 @@ python responder.py "tu pregunta con sus alternativas"
 
 ## Estado (auditoría)
 
-`EL CEREBRO ESTA SANO` · 33 fuentes · 1059 páginas · 54 preguntas de banco (las 54 se encuentran aunque las pegues con alternativas) · 0 páginas ciegas (86 páginas de fotos o tablas leídas con visión).
+`EL CEREBRO ESTA SANO` · 34 fuentes · 1106 páginas · 54 preguntas de banco (las 54 se encuentran aunque las pegues con alternativas) · 0 páginas ciegas (133 páginas de fotos, tablas o diapositivas-imagen leídas con visión).
 
 ---
 
